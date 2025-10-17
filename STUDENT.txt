@@ -1,0 +1,3 @@
+Nama: [Your Name]
+Email: [your.email@example.com]
+URL:  https://heroic-nasturtium-8e9fef.netlify.app/
